@@ -73,11 +73,11 @@ brew install adg gh-address-cr idocs
 ## 📡 Recent Transmissions [rbbtsn0w.me]
 
 <!-- BLOG-POST-LIST:START -->
+- ▷ [macOS App Sandbox 的授权防线：Read-Only Bookmark 降权、撤销竞态与单文件原子替换](https://rbbtsn0w.me/posts/macos-app-sandbox-read-only-bookmark-atomic-replace/) — `Nov 30, 2026`
+- ▷ [还在用 UIScreen.main 算布局？iOS 可调整窗口的迁移与验证](https://rbbtsn0w.me/posts/ios-app-resizability-retire-uiscreen-main/) — `Nov 14, 2026`
+- ▷ [Safari 扩展与 macOS 宿主的状态同步：任务认领、异步清理与离线回放](https://rbbtsn0w.me/posts/safari-extension-macos-deterministic-state-sync-replay/) — `Nov 13, 2026`
 - ▷ [从“截图生成”到“证据闭环”：App Store 创意资产全链路审计与确定性重现架构](https://rbbtsn0w.me/posts/app-store-creative-provenance-audit-architecture/) — `Oct 19, 2026`
-- ▷ [macOS/iOS 音频闪避（Audio Ducking）与平滑混音工程实践：AVFoundation 协同管线与并发陷阱](https://rbbtsn0w.me/posts/avfoundation-smooth-audio-ducking-mixing/) — `Oct 19, 2026`
-- ▷ [拆解 Xcode 27 mcpbridge：Apple 没有用 swift-sdk，而是自研了一整套 MCP 栈](https://rbbtsn0w.me/posts/xcode27-mcpbridge-architecture/) — `Sep 18, 2026`
-- ▷ [wechat-publisher 架构设计：如何用 TypeScript 打造高保真微信排版管道](https://rbbtsn0w.me/posts/wechat-publisher-architecture-pipeline/) — `Sep 16, 2026`
-- ▷ [让多个 Agent 在同一条 Stack 上安全协同：Stacked PR 深度实战](https://rbbtsn0w.me/posts/stacked-prs-agent-collaboration/) — `Sep 15, 2026`
+- ▷ [AVFoundation 音频闪避：音量渐变、语音停顿与 Swift 并发边界](https://rbbtsn0w.me/posts/avfoundation-smooth-audio-ducking-mixing/) — `Oct 19, 2026`
 <!-- BLOG-POST-LIST:END -->
 
 ---
