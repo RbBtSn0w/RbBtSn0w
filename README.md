@@ -73,11 +73,11 @@ brew install adg gh-address-cr idocs
 ## 📡 Recent Transmissions [rbbtsn0w.me]
 
 <!-- BLOG-POST-LIST:START -->
+- ▷ [SwiftUI 三位创始人的幕后坦白：为什么没开源、何时下沉 AppKit，以及 AI 时代的小众原生软件](https://rbbtsn0w.me/posts/swiftui-cofounders-hybrid-stack-ai-apps/) — `Dec 06, 2026`
 - ▷ [macOS App Sandbox 的授权防线：Read-Only Bookmark 降权、撤销竞态与单文件原子替换](https://rbbtsn0w.me/posts/macos-app-sandbox-read-only-bookmark-atomic-replace/) — `Nov 30, 2026`
 - ▷ [还在用 UIScreen.main 算布局？iOS 可调整窗口的迁移与验证](https://rbbtsn0w.me/posts/ios-app-resizability-retire-uiscreen-main/) — `Nov 14, 2026`
 - ▷ [Safari 扩展与 macOS 宿主的状态同步：任务认领、异步清理与离线回放](https://rbbtsn0w.me/posts/safari-extension-macos-deterministic-state-sync-replay/) — `Nov 13, 2026`
 - ▷ [从“截图生成”到“证据闭环”：App Store 创意资产全链路审计与确定性重现架构](https://rbbtsn0w.me/posts/app-store-creative-provenance-audit-architecture/) — `Oct 19, 2026`
-- ▷ [AVFoundation 音频闪避：音量渐变、语音停顿与 Swift 并发边界](https://rbbtsn0w.me/posts/avfoundation-smooth-audio-ducking-mixing/) — `Oct 19, 2026`
 <!-- BLOG-POST-LIST:END -->
 
 ---
