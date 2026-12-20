@@ -73,11 +73,11 @@ brew install adg gh-address-cr idocs
 ## 📡 Recent Transmissions [rbbtsn0w.me]
 
 <!-- BLOG-POST-LIST:START -->
+- ▷ [Swift MCP SDK 1.0 迁移指南：对比 Xcode 27 mcpbridge 与 Tuist 静态链接避坑](https://rbbtsn0w.me/posts/swift-mcp-sdk-1-0-migration/) — `Dec 19, 2026`
 - ▷ [SwiftUI 两个隐蔽的布局与拖放坑：scrollPosition 重排漂移与 NSItemProvider 会话过期](https://rbbtsn0w.me/posts/swiftui-scrollposition-reflow-nsitemprovider-drop/) — `Dec 15, 2026`
 - ▷ [macOS CI 总是慢得莫名其妙？别全怪 xcodebuild，这几处外围脚本细节最烧时间](https://rbbtsn0w.me/posts/macos-python-tooling-clonefile-httpserver-ci/) — `Dec 14, 2026`
 - ▷ [别急着让 AI Agent 自动跑 XCUITest：0 用例假绿灯、isHittable 空点与桌面隔离实战](https://rbbtsn0w.me/posts/deterministic-apple-ui-testing-isolation-architecture/) — `Dec 14, 2026`
 - ▷ [SwiftUI 三位创始人的幕后坦白：为什么没开源、何时下沉 AppKit，以及 AI 时代的小众原生软件](https://rbbtsn0w.me/posts/swiftui-cofounders-hybrid-stack-ai-apps/) — `Dec 06, 2026`
-- ▷ [macOS App Sandbox 的授权防线：Read-Only Bookmark 降权、撤销竞态与单文件原子替换](https://rbbtsn0w.me/posts/macos-app-sandbox-read-only-bookmark-atomic-replace/) — `Nov 30, 2026`
 <!-- BLOG-POST-LIST:END -->
 
 ---
